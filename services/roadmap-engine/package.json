@@ -1,0 +1,12 @@
+{
+    "name": "@CampusHub/roadmap-engine",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "echo 'Roadmap Engine — not yet implemented'",
+        "build": "echo 'Roadmap Engine — not yet implemented'"
+    },
+    "dependencies": {
+        "@CampusHub/shared": "workspace:*"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "name": "@CampusHub/social-service",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "dev": "echo 'Social Service — not yet implemented'",
+        "build": "echo 'Social Service — not yet implemented'"
+    },
+    "dependencies": {
+        "@CampusHub/shared": "workspace:*"
+    }
+}
