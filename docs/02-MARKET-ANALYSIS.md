@@ -89,7 +89,7 @@ The closest conceptual match is **Google Career Dreamer + NotebookLM + LinkedIn 
 - Giving every student live AI credits = burn rate nightmare at scale
 - **Mitigation (Revised — Content-First Model):**
   - **Don't give students AI credits.** Instead, **you** pre-generate all study materials.
-  - **Phase 1 scope:** Focus exclusively on **MIT Bangalore, CSE Core + AI/ML + Data Science** branches.
+  - **Phase 1 scope:** Focus exclusively on **Mohan Babu University, CSE Core + AI/ML + Data Science** branches.
   - Collect all notes, syllabi, past papers for these 3 branches → Run them through the AI pipeline yourself → Generate mindmaps, audio, flashcards, quizzes for every subject.
   - Students consume **pre-built content**, not live AI generations. This means:
     - **Zero marginal AI cost per user.** You pay once to generate; thousands consume for free.
@@ -131,11 +131,11 @@ The closest conceptual match is **Google Career Dreamer + NotebookLM + LinkedIn 
 ## 6. Go-to-Market Strategy (Proposed)
 
 ### Phase 1: Campus Launch (Months 0-6)
-- **Target:** MIT Bangalore — CSE Core, AI/ML, Data Science branches only
+- **Target:** Mohan Babu University — CSE Core, AI/ML, Data Science branches only
 - **Lead with:** Pre-generated AI study materials (mindmaps, audio, flashcards) for all subjects in these 3 branches
 - **Strategy:** You personally collect notes/syllabi → Batch-generate all content → Students get a polished library from day 1, not a raw AI tool
 - **Why this works:** Zero AI cost per user, guaranteed quality, immediate value, you know the campus
-- **Goal:** 1,000-2,000 active students at MIT Bangalore
+- **Goal:** 1,000-2,000 active students at Mohan Babu University
 
 ### Phase 2: Roadmap + Social (Months 6-12)
 - **Add:** Career Roadmap Engine + basic social features (cohorts, DMs)

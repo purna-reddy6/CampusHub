@@ -10,7 +10,7 @@ export const currentUser = {
     name: 'Purna Sainath Reddy V',
     email: 'vpurnareddy6@gmail.com',
     avatar: 'SV',
-    college: 'MIT Bangalore',
+    college: 'Mohan Babu University',
     branch: 'Computer Science (AI/ML)',
     year: 3,
     cgpa: 8.7,
@@ -208,17 +208,17 @@ export const socialFeed = [
 ];
 
 export const mentors = [
-    { id: 'mn1', name: 'Vikram S', role: 'SDE @ Microsoft', avatar: 'VS', batch: '2024', college: 'MIT Bangalore', skills: ['DSA', 'System Design', 'C++'], mentees: 3, rating: 4.9 },
-    { id: 'mn2', name: 'Anisha R', role: 'ML Engineer @ Google', avatar: 'AR', batch: '2023', college: 'MIT Bangalore', skills: ['ML', 'Python', 'TensorFlow'], mentees: 5, rating: 4.8 },
-    { id: 'mn3', name: 'Rohit P', role: 'SDE II @ Amazon', avatar: 'RP', batch: '2023', college: 'MIT Bangalore', skills: ['Full Stack', 'AWS', 'Java'], mentees: 4, rating: 4.7 },
+    { id: 'mn1', name: 'Vikram S', role: 'SDE @ Microsoft', avatar: 'VS', batch: '2024', college: 'Mohan Babu University', skills: ['DSA', 'System Design', 'C++'], mentees: 3, rating: 4.9 },
+    { id: 'mn2', name: 'Anisha R', role: 'ML Engineer @ Google', avatar: 'AR', batch: '2023', college: 'Mohan Babu University', skills: ['ML', 'Python', 'TensorFlow'], mentees: 5, rating: 4.8 },
+    { id: 'mn3', name: 'Rohit P', role: 'SDE II @ Amazon', avatar: 'RP', batch: '2023', college: 'Mohan Babu University', skills: ['Full Stack', 'AWS', 'Java'], mentees: 4, rating: 4.7 },
 ];
 
 // ── RESUME ───────────────────────────────────────────────────
 
 export const resumeData = {
-    personalInfo: { fullName: 'Purna Sainath Reddy V', email: 'vpurnareddy6@gmail.com', phone: '+91 98765 43210', location: 'Bangalore, India', linkedin: 'linkedin.com/in/Purna-corry', github: 'github.com/purna-reddy6', website: 'Purna.dev' },
+    personalInfo: { fullName: 'Purna Sainath Reddy V', email: 'vpurnareddy6@gmail.com', phone: '+91 98765 43210', location: 'Bangalore, India', linkedin: 'linkedin.com/in/purna-reddy', github: 'github.com/purna-reddy6', website: 'purna-reddy6.github.io' },
     education: [
-        { institution: 'MIT Bangalore', degree: 'B.Tech', field: 'Computer Science (AI/ML)', startDate: '2024', endDate: '2028', cgpa: 8.7 },
+        { institution: 'Mohan Babu University', degree: 'B.Tech', field: 'Computer Science (AI/ML)', startDate: '2024', endDate: '2028', cgpa: 8.7 },
     ],
     experience: [
         { company: 'CityMind (Personal Project)', position: 'Full Stack Developer', dates: 'Jan 2026 – Present', bullets: ['Built urban planning AI platform using AMD architecture', 'Implemented real-time data visualization with React Flow', 'Designed microservices backend with Node.js and PostgreSQL'] },
