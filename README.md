@@ -2,7 +2,7 @@
 
 > **Instagram is for creators. LinkedIn is for professionals. CampusHub is for students.**
 
-**Live demo:** https://CampusHub-flame-chi.vercel.app — _Demo: runs on bundled sample data._
+**Live demo:** [https://CampusHub-flame-chi.vercel.app](https://campushub-rouge.vercel.app/) — _Demo: runs on bundled sample data._
 
 A graph/map-based social platform where every student's academic and career journey is visualized as an interactive roadmap — and every feature of the platform feeds into making that roadmap actionable.
 
